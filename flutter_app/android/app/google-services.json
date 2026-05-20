@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "571088228180",
+    "project_id": "sim-shield-6e1ff",
+    "storage_bucket": "sim-shield-6e1ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571088228180:android:514442724b64c0e95f02c1",
+        "android_client_info": {
+          "package_name": "com.example.sim_shield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4G3luoRb3dOVEmx9TpnVMnCvYqTC_nhs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:571088228180:android:f24b5754f468d6a85f02c1",
+        "android_client_info": {
+          "package_name": "com.mrdata.simshield"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4G3luoRb3dOVEmx9TpnVMnCvYqTC_nhs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
